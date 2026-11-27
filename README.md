@@ -11,8 +11,9 @@
 
 - 🎓 Cursando Ciência da Computação na Universidade Federal de Lavras (UFLA)
 - 🎮 Foco em desenvolvimento de jogos com Game Maker, Godot e Unity
-- 🔭 Trabalhando em: [GameTrack](https://github.com/SEU-USUARIO/GameTrack) e protótipos de jogos
+- 🔭 Trabalhando em: [GameTrack](https://github.com/daaryuu/GameTrack) e protótipos de jogos
 - 🌱 Aprendendo: Programação de jogos em Game Maker
+- 🕹️ Meus jogos: [daaryuu.itch.io](https://daaryuu.itch.io)
 - 📫 Contato: rafael.bortolotti@estudante.ufla.br
 
 ## 🛠️ Ferramentas e tecnologias
@@ -22,12 +23,13 @@
 ![GameMaker](https://img.shields.io/badge/-GameMaker-000000?logo=gamemaker&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)
+[![itch.io](https://img.shields.io/badge/-itch.io-FA5C5C?logo=itchdotio&logoColor=white)](https://daaryuu.itch.io)
 
 ## 📂 Projetos em destaque
 
 | Projeto | Descrição |
 |---|---|
-| [GameTrack](https://github.com/SEU-USUARIO/GameTrack) | Projeto da disciplina de Engenharia de Software |
+| [GameTrack](https://github.com/daaryuu/GameTrack) | Projeto da disciplina de Engenharia de Software |
 
 ## 📊 GitHub stats
 
